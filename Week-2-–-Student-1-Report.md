@@ -1,6 +1,4 @@
 ## Student 1 – Week 2 Report
-**Name:** Abdullah Kanbur  
-**Role:** Application-level support and integration
 
 ---
 
