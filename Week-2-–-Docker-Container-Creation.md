@@ -1,5 +1,3 @@
-## Student 1 – Week 2 Report
-
 ---
 
 ## Overview
