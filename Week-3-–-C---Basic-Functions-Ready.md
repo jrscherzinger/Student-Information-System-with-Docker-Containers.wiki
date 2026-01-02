@@ -6,7 +6,7 @@ This week focused on verifying that the application successfully performs databa
 
 ---
 
-## ++ Core Functionality Verification
+##++ Core Functionality Verification
 Verified that the Student Information System supports full CRUD operations (Create, Read, Update, Delete).
 Confirmed that all database operations are executed using proper transaction handling.
 Ensured that the CLI interface correctly exposes CRUD functionality.
