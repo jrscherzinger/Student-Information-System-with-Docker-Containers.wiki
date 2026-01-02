@@ -1,5 +1,4 @@
 ---
-
 ## Overview
 During Week 3, my primary responsibility as Team Leader (Student 1) was to coordinate the completion of the core C++ functionality, ensure system stability across Docker and CI environments, and track overall project progress.
 This week focused on verifying that the application successfully performs database operations and that all components work together as an integrated system.
